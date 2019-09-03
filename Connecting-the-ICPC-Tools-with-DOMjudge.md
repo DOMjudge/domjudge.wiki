@@ -20,7 +20,7 @@ To use the ICPC Tools the following is needed:
 * One or more GUI machines to run presentation clients. Normally these are set up in the room(s) where the teams are sitting during the contest and hooked up to a beamer or big screen.
 * A recent build of the ICPC Tools. Note that the builds on the [ICPC Tools home page](https://icpc.baylor.edu/icpctools/) are not new enough; the builds that are linked there at the bottom might be, but [this](https://drive.google.com/open?id=1MpIEsZWTBManHMj7jI1hxED-P-0gvIXf) version is recommended and this guide is written using that version.
 
-Note that the resolver supports running multiple connected machines in client/server mode, but this is will not be explained in this guide.
+Note that the resolver supports running multiple connected machines in client/server mode, but this will not be explained in this guide.
 
 All machines that will run (one of) the ICPC Tools will require Java.
 
@@ -38,7 +38,7 @@ Replace the contests of the `cds/usr/servers/cds/config/cdsConfig.xml` file with
 
 ```xml
 <cds>
-    <!-- Set location= to a directory that the user that will run the CDS can write to -->
+    <!-- Set location= to a directory that the user running the CDS can write to -->
     <contest location="/home/cds/contest-data" recordReactions="false">
         <!-- Set the url to the URL of your DOMjudge installation, followed by /api/contests/<cid>, where <cid> is your CID or external ID -->
         <!-- Set the user and password to the user you created in the previous step -->
@@ -86,7 +86,7 @@ From the ICPC Tools zip, unpack `presentations-2.1.23.zip` on the machines that 
 
 ```bash
 cd <directory where the presentation client has been unpacked to, normally called presentations-2.1.23>
-./client.sh <someid> https://<server ip>:8443/ presentation <presAdmin password>
+./client.sh <someid> https://<server ip>:8443/ presentation <presentation password>
 ```
 
 Replace `<id>` with a unique ID that can be used to recognize this machine and `<presentation password>` with the password of the `presentation` user from `users.xml`.
