@@ -18,7 +18,7 @@ To use the ICPC Tools the following is needed:
 * A GUI machine to run the presentation admin.
 * A GUI machine to run the resolver. This can be the same machine as the presentation admin, since the tools will not have to run at the same time. This machine should be hooked up to a beamer or big screen in the room where you will announce the results.
 * One or more GUI machines to run presentation clients. Normally these are set up in the room(s) where the teams are sitting during the contest and hooked up to a beamer or big screen.
-* A recent build of the ICPC Tools. Note that the builds on the [ICPC Tools home page](https://icpc.baylor.edu/icpctools/) are not new enough; the builds that are linked there ate the bottom might be, but [this](https://drive.google.com/open?id=1MpIEsZWTBManHMj7jI1hxED-P-0gvIXf) version is recommended and this guide is written using that version.
+* A recent build of the ICPC Tools. Note that the builds on the [ICPC Tools home page](https://icpc.baylor.edu/icpctools/) are not new enough; the builds that are linked there at the bottom might be, but [this](https://drive.google.com/open?id=1MpIEsZWTBManHMj7jI1hxED-P-0gvIXf) version is recommended and this guide is written using that version.
 
 Note that the resolver supports running multiple connected machines in client/server mode, but this is will not be explained in this guide.
 
