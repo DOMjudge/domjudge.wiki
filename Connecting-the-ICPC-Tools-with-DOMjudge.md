@@ -1,5 +1,3 @@
-# Connecting the ICPC Tools with DOMjudge
-
 **NOTE: this is still a WIP since the current ICPC Tools builds are broken**
 
 The [ICPC Tools](https://icpc.baylor.edu/icpctools/) are a set of tools that can be used for ICPC-style contests.
