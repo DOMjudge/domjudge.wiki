@@ -26,7 +26,7 @@ All machines that will run (one of) the ICPC Tools will require Java.
 
 # Setting up DOMjudge
 
-In DOMjudge, create a user with the `API reader`, `API writer` and `Source code reader` roles and give it some (secure) password. Note down the username and password somewhere. Also note down the CID of the contest you want to use, which can be found on the jury contest page.
+In DOMjudge, create a user with the `API reader`, `API writer` and `Source code reader` roles and give it some (secure) password (note that the password will be stored in an XML file, so better not use characters like `&`). Note down the username and password somewhere. Also note down the CID of the contest you want to use, which can be found on the jury contest page.
 
 **Note**: if you run DOMjudge with the configuration option `data_source` set to either `1` or `2`, you need to use the external ID of the contest instead of the CID. By default DOMjudge runs with `data_source=0` and unless you know what you are doing you should not have to change this. However, DOMjudge Demoweb runs with `data_source=1` so if you use that for testing use the external ID!
 
