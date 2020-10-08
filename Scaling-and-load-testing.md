@@ -7,8 +7,11 @@ https://github.com/ubergeek42/domjudge-gatling
 
 
 ## Some tuning options:
-* https://github.com/DOMjudge/domjudge/blob/master/etc/domjudge-fpm.conf.in#L15 - Adjust the `max_children` value in the fpm configuration. This value is based on the amount of memory your server has, divided by the memory usage of the domjudge php process. The guidelines in the file indicate 40 per GiB of memory(which is ~25MiB/process), but I think this should be closer to ~125MiB per process(~10/GiB).
-    * You need at least one worker per concurrent connection you expect to handle. Remember that requests from judgehosts count, as well as all requests from team machines/spectators/etc. Most DOMjudge webpages automatically refresh every 30s(Scoreboard, team page, etc)
+* https://github.com/DOMjudge/domjudge/blob/master/etc/domjudge-fpm.conf.in#L15 - Adjust the `max_children` value in the fpm configuration. This value is based on the amount of memory your server has, divided by the memory usage of the domjudge php process. You can find the amount of memory being used per fpm worker process by looking in htop at the `RES` column(or `rss` column from ps). The comments in the file suggest it uses around ~25MiB, but ~70MiB seems to be more accurate these days. So if you have a 16GiB server, you should set this to something like: 15GiB/70MiB ~= 220. You need to make sure to leave some headroom for the rest of the processes on the server(and will need to allow even more room if you're running your database on the same host).
+
+    * You need at least one worker per concurrent connection you expect to handle. Remember that requests from judgehosts count(they check in every ~10s), as well as all requests from team machines/spectators/jury/admins/etc. Most DOMjudge webpages automatically refresh every 30s(Scoreboard, team page, etc).
+    * If you have ~1000 users, you're looking at a lower bound of around ~33 requests/second just based on the default 30s refresh of the scoreboard pages.
+    * Your mysql server's max_connections value should probably be at least as large as the total number of fpm worker processes as well.
 
 * In the `server` block of nginx, you may want to enable caching file descriptors/metadata. Something like the following has been used in the past:
     ```
