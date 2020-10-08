@@ -22,7 +22,8 @@ https://github.com/ubergeek42/domjudge-gatling
   open_file_cache_valid    30s;
   open_file_cache_min_uses 2;
   open_file_cache_errors   on;
-```
+    ```
+
 * Enable caching of static content(If using nginx). In the `location` block, you may want to turn on caching for static files. This will help reduce the number of hits to nginx; and allow offloading static content to a CDN if you're using one.
     ```
     # enable caching for static files
@@ -31,4 +32,4 @@ https://github.com/ubergeek42/domjudge-gatling
       log_not_found	off;
       expires		6h; # adjust as needed
     }
-```
+    ```
