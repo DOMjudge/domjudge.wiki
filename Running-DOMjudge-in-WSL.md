@@ -5,7 +5,7 @@ https://docs.microsoft.com/en-us/windows/wsl/faq
 ## WSL with DOMjudge
 WSL simulates enough of the Linux features needed to install DOMjudge. The DOMjudge team does not explicitly test if this still works when they release a new version. This page has some pointers to get it to work.
 
-# Using the correct distribution version
+## Using the correct distribution version
 Check if the Distribution you want to use is WSLv2, you can do this with `wsl -l -v`.
 Using a distribution which is version 1 comes with a possible performance penalty but might work for the domserver.
 The judgehost needs cgroup capabilities which are not available in WSLv1. Because of the current configure flow the user would need to do a manual configure to get the installation configured. The additional work needed is in our opinion not worth the investigation.
