@@ -15,7 +15,11 @@ If you use a distribution with version 2 the installation is currently possible.
 Do both the initial clone/download of the release and all configure steps inside this container. Installation works the same as for a default linux installation.
 
 ## Some last pointers:
-Please be aware that all network ports are shared between the WSL and the windows machine. Listing the listening ports inside WSL might not list fully correct information.
-If you encounter issues we might be able to help if you provide the following information:
-From powershell: `wsl -l -v`
-From within the distribution: `uname -r`, `grep cgroup /proc/filesystems` and from the directory where you unpacked DOMjudge `pwd; ls -l` 
+* Please be aware that all network ports are shared between the WSL and the windows machine. Listing the listening ports inside WSL might not list fully correct information.
+* If you encounter issues we might be able to help if you provide the following information:
+  * From powershell:
+    * `wsl -l -v`
+  * From within the distribution:
+    * `uname -r`, 
+    * `grep cgroup /proc/filesystems`
+    * and from the directory where you unpacked DOMjudge `pwd; ls -l` 
