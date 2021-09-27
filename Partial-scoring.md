@@ -23,4 +23,4 @@ and ranks. Introducing partial scoring would require going through all
 this code to find any such hidden assumptions.
 
 As a starter for code that will need to be modified, see:
-https://github.com/DOMjudge/domjudge/blob/master/webapp/src/Service/ScoreboardService.php
+https://github.com/DOMjudge/domjudge/blob/main/webapp/src/Service/ScoreboardService.php
