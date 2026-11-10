@@ -1,6 +1,6 @@
 **NOTE: this guide will be updated when the new ICPC Tools build is stable**
 
-The [ICPC Tools](https://icpc.baylor.edu/icpctools/) are a set of tools that can be used for ICPC-style contests.
+The [ICPC Tools](https://tools.icpc.global/) are a set of tools that can be used for ICPC-style contests.
 This page describes setting up some of them with DOMjudge:
 * The CDS, which is needed for other tools to connect to.
 * The resolver, which can be used to resolve a frozen scoreboard and announce winners.
@@ -8,6 +8,8 @@ This page describes setting up some of them with DOMjudge:
 * The presentation client, a tool that can display useful and nice information during a contest.
 
 # Requirements
+
+**The information below is outdated and the mentioned releases/versions of the ICPC tools and CDS are not available anymore.**
 
 To use the ICPC Tools the following is needed:
 
@@ -18,7 +20,7 @@ To use the ICPC Tools the following is needed:
 * A GUI machine to run the presentation admin.
 * A GUI machine to run the resolver. This can be the same machine as the presentation admin, since the tools will not have to run at the same time. This machine should be hooked up to a beamer or big screen in the room where you will announce the results.
 * One or more GUI machines to run presentation clients. Normally these are set up in the room(s) where the teams are sitting during the contest and hooked up to a beamer or big screen.
-* A recent build of the ICPC Tools. Note that the builds on the [ICPC Tools home page](https://icpc.baylor.edu/icpctools/) are not new enough; the builds that are linked there at the bottom are, so use these. This guide is written using build 2.1.2100.
+* A recent build of the ICPC Tools. Note that the builds on the [ICPC Tools home page](https://tools.icpc.global/) are not new enough; the builds that are linked there at the bottom are, so use these. This guide is written using build 2.1.2100.
 
 Note that the resolver supports running multiple connected machines in client/server mode, but this will not be explained in this guide.
 
